@@ -76,8 +76,8 @@ function Navbar() {
       </ul>
 
       <div className="nav-actions">
-        <Link to="/join" className="nav-cta" onClick={closeMenu}>
-          Find a Team
+        <Link to="/contact" className="nav-cta" onClick={closeMenu}>
+          Get Started
         </Link>
 
         <button
@@ -106,6 +106,13 @@ function Navbar() {
         <Link to="/about" onClick={closeMenu} style={linkStyle(4)}>About</Link>
         <Link to="/portfolio" onClick={closeMenu} style={linkStyle(5)}>Portfolio</Link>
         <Link to="/contact" onClick={closeMenu} style={linkStyle(6)}>Contact</Link>
+        <Link 
+        to="/contact" 
+        onClick={closeMenu} 
+        className="mobile-menu-button"
+    >
+        Get Started
+    </Link>
       </div>
     </nav>
   );

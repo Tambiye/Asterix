@@ -90,118 +90,121 @@ Returns.
 
     
     </main>
-<section className="services">
-  <div className="services-overlay" />
+<section className="services-home">
+  <div className="services-overlay-home" />
 
-  <div className="services-header">
-    <p className="services-kicker">* What We Do</p>
+  <div className="services-header-home">
+    <p className="services-kicker-home">* What We Do</p>
 
-    <h2 className="services-title">
+    <h2 className="services-title-home">
       Full-Spectrum <span>Property Services</span>
     </h2>
-<p className="services-subtitle">
-  From onboarding to ongoing management, our team manages every aspect of your property with care and precision.
-</p>
+
+    <p className="services-subtitle-home">
+      From onboarding to ongoing management, our team manages every aspect of your property with care and precision.
+    </p>
   </div>
 
-  <div className="services-grid">
-    <div className="service-card card-left">
-      <div className="service-media">
+  <div className="services-grid-home">
+    <div className="service-card-home">
+      <div className="service-media-home">
         <img
           src="/images/high-view-hands-stationery-items.jpg"
           alt="Property Management"
-          className="service-image"
+          className="service-image-home"
         />
       </div>
 
-      <div className="service-content">
-        <div className="service-icon">
+      <div className="service-content-home">
+        <div className="service-icon-home">
           <Building2 size={28} strokeWidth={2.2} />
         </div>
 
-        <h3 className="service-title">Property Management</h3>
+        <h3 className="service-title-home">Property Management</h3>
 
-       <p className="service-description">
-  Rent collection, tenant screening, maintenance coordination, and financial reporting.
-</p>
+        <p className="service-description-home">
+          Rent collection, tenant screening, maintenance coordination, and financial reporting.
+        </p>
 
-        <a href="#" className="service-link">
+        <a href="#" className="service-link-home">
           LEARN MORE →
         </a>
       </div>
     </div>
 
-    <div className="service-card card-up">
-      <div className="service-media">
+    <div className="service-card-home">
+      <div className="service-media-home">
         <img
           src="/images/selective-focus-design-architecture.jpg"
           alt="VeriCheck Verification"
-          className="service-image"
+          className="service-image-home"
         />
       </div>
 
-      <div className="service-content">
-        <div className="service-icon">
+      <div className="service-content-home">
+        <div className="service-icon-home">
           <BadgeCheck size={28} strokeWidth={2.2} />
         </div>
 
-        <h3 className="service-title">VeriCheck™ Verification</h3>
+        <h3 className="service-title-home">VeriCheck™ Verification</h3>
 
-      <p className="service-description">
-  On-demand property verification with a five-pillar scoring system. PRS 60 minimum.
-</p>
+        <p className="service-description-home">
+          On-demand property verification with a five-pillar scoring system. PRS 60 minimum.
+        </p>
 
-        <a href="#" className="service-link">
+        <a href="#" className="service-link-home">
           SEE PROPERTIES →
         </a>
       </div>
     </div>
 
-    <div className="service-card card-up">
-      <div className="service-media">
+    <div className="service-card-home">
+      <div className="service-media-home">
         <img
           src="/images/happy-couple-planning-redecorating-house.jpg"
           alt="Tenant Placement"
-          className="service-image"
+          className="service-image-home"
         />
       </div>
 
-      <div className="service-content">
-        <div className="service-icon">
+      <div className="service-content-home">
+        <div className="service-icon-home">
           <KeyRound size={28} strokeWidth={2.2} />
         </div>
 
-        <h3 className="service-title">Tenant Placement</h3>
-<p className="service-description">
-  Rigorous tenant screening, guarantor checks, NIN validation, and secure lease execution.
-</p>
-        <a href="#" className="service-link">
+        <h3 className="service-title-home">Tenant Placement</h3>
+
+        <p className="service-description-home">
+          Rigorous tenant screening, guarantor checks, NIN validation, and secure lease execution.
+        </p>
+
+        <a href="#" className="service-link-home">
           BROWSE LISTINGS →
         </a>
       </div>
     </div>
 
-    <div className="service-card card-right">
-      <div className="service-media">
+    <div className="service-card-home">
+      <div className="service-media-home">
         <img
           src="/images/eden-constantino-ZdqbVNg1ptc-unsplash.jpg"
           alt="Property Intelligence"
-          className="service-image"
+          className="service-image-home"
         />
       </div>
 
-      <div className="service-content">
-        <div className="service-icon">
+      <div className="service-content-home">
+        <div className="service-icon-home">
           <BarChart3 size={28} strokeWidth={2.2} />
         </div>
 
-        <h3 className="service-title">Property Intelligence</h3>
+        <h3 className="service-title-home">Property Intelligence</h3>
 
-        <p className="service-description">
-  Real-time landlord dashboard with occupancy, rent history, maintenance updates, and performance insights.
+     <p className="service-description-home">
+  Landlord dashboard showing occupancy, rent history, maintenance updates, and performance insights.
 </p>
 
-        <span className="coming-soon">COMING SOON</span>
+        <span className="coming-soon-home">COMING SOON</span>
       </div>
     </div>
   </div>

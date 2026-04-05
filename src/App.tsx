@@ -27,7 +27,11 @@ function App() {
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
-
+<div className="whatsapp-icon idle">
+    <a href="https://wa.me/message/I64ZEMBGDJK7A1" target="_blank" rel="noopener noreferrer">
+        <img src="images/whatsapp_1051374.png" alt="WhatsApp" />
+    </a>
+</div>
       <Footer />
     </>
   );
