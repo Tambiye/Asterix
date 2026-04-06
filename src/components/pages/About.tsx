@@ -1,3 +1,10 @@
+import {
+  Landmark,
+  ShieldCheck,
+  CreditCard,
+  BadgeCheck,
+} from "lucide-react";
+
 export default function About() {
     return (
         <>
@@ -211,6 +218,40 @@ export default function About() {
             markets.
           </p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section className="credentials-section">
+  <div className="credentials-container">
+    <div className="credentials-header">
+      <span className="credentials-label">CREDENTIALS</span>
+      <h2>
+        Verified & <span>Registered</span>
+      </h2>
+    </div>
+
+    <div className="credentials-grid">
+      <div className="credential-card">
+        <Landmark size={18} />
+        <span>CAC Registered — RC Number on file</span>
+      </div>
+
+      <div className="credential-card">
+        <BadgeCheck size={18} />
+        <span>VeriCheck™ — Sister Company</span>
+      </div>
+
+      <div className="credential-card">
+        <CreditCard size={18} />
+        <span>Paystack & Flutterwave Integrated</span>
+      </div>
+
+      <div className="credential-card">
+        <ShieldCheck size={18} />
+        <span>NDPR Compliant Data Practices</span>
       </div>
     </div>
   </div>

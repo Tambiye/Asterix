@@ -1,4 +1,10 @@
 import { Building2, BadgeCheck, KeyRound, BarChart3 } from "lucide-react";
+import {
+  Landmark,
+  ShieldCheck,
+  CreditCard,
+  
+} from "lucide-react";
 
 export default function Home() {
   return (<>
@@ -77,15 +83,34 @@ Returns.
           </div>
         </div>
 
-        <div className="hero-brands">
-          <div className="container hero-brands-inner">
-            <span>ADIRA</span>
-            <span>ADMIN KHC</span>
-            <span>Holcim</span>
-            <span>MNC</span>
-            <span>TELKOMSEL</span>
-          </div>
-        </div>
+     
+
+ <div className="hero-brands">
+  <div className="hero-brands-container">
+    <div className="hero-brands-grid">
+      <div className="hero-brands-inner">
+        <Landmark size={18} />
+        <span>CAC Registered — RC Number on file</span>
+      </div>
+
+      <div className="hero-brands-inner">
+        <BadgeCheck size={18} />
+        <span>VeriCheck™ — Sister Company</span>
+      </div>
+
+      <div className="hero-brands-inner">
+        <CreditCard size={18} />
+        <span>Paystack & Flutterwave Integrated</span>
+      </div>
+
+      <div className="hero-brands-inner">
+        <ShieldCheck size={18} />
+        <span>NDPR Compliant Data Practices</span>
+      </div>
+    </div>
+  </div>
+</div>
+
       </section>
 
     
